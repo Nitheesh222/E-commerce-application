@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand -->
+    <color name="colorPrimary">#5C6BC0</color>
+    <color name="colorPrimaryDark">#3949AB</color>
+    <color name="colorPrimaryVariant">#7986CB</color>
+    <color name="colorAccent">#FF7043</color>
+
+    <!-- Background -->
+    <color name="colorBackground">#F5F6FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="colorTextPrimary">#1A1A2E</color>
+    <color name="colorTextSecondary">#6B7280</color>
+    <color name="colorTextHint">#9CA3AF</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="colorSuccess">#10B981</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorWarning">#F59E0B</color>
+
+    <!-- Splash -->
+    <color name="splashBackground">#5C6BC0</color>
+
+    <!-- Divider -->
+    <color name="colorDivider">#E5E7EB</color>
+
+    <!-- Shimmer -->
+    <color name="shimmerBase">#E8E8E8</color>
+    <color name="shimmerHighlight">#F5F5F5</color>
+
+    <!-- Rating star -->
+    <color name="colorStar">#F59E0B</color>
+
+    <!-- Badge -->
+    <color name="colorBadge">#FF7043</color>
+
+    <!-- Input background -->
+    <color name="colorInputBackground">#F9FAFB</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+</resources>
